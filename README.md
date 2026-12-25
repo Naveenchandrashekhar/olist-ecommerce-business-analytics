@@ -47,8 +47,8 @@ Business Analyst | Business Analytics | SQL | Power BI
 
 ## Project Documentation
 
-| Document | Description |
-|---|---|
-| [Business Case Study](01_Business_Understanding/Olist_Business_Case_Study.docx) | Business overview, objectives and business questions |
-| [Database Schema & ER Diagram](02_Data_Modeling/Olist_Database_Schema.docx) | Database structure, entity relationships and data modelling |
-| [Business Questions](03_SQL_Analysis/Olist_Business_Questions.docx) | Business questions addressed through SQL analysis |
+| Document | View Online (PDF) | Download (Word) |
+|---|---|---|
+| Business Case Study | [View PDF](01_Business_Understanding/Olist_Business_Case_Study.pdf) | [Download DOCX](01_Business_Understanding/Olist_Business_Case_Study.docx) |
+| Database Schema & ER Diagram | [View PDF](02_Data_Modeling/Olist_Database_Schema.pdf) | [Download DOCX](02_Data_Modeling/Olist_Database_Schema.docx) |
+| Business Questions | [View PDF](03_SQL_Analysis/Olist_Business_Questions.pdf) | [Download DOCX](03_SQL_Analysis/Olist_Business_Questions.docx) |
