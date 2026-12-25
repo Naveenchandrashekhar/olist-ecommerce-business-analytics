@@ -49,7 +49,6 @@ Business Analyst | Business Analytics | SQL | Power BI
 
 | Document | Description |
 |---|---|
-| [Business Case Study](01_Business_Understanding/Olist_Business_Case_Study) | Business overview, objectives, requirements and business questions |
-| [Database Schema & ER Diagram](02_Data_Modeling/) | Database structure, entity relationships and data modelling |
-| [Process Flow](01_Business_Understanding/) | E-commerce order lifecycle and business process |
-| [SQL Analysis](03_SQL_Analysis/) | SQL scripts and solutions to the business questions |
+| [Business Case Study](01_Business_Understanding/Olist_Business_Case_Study.docx) | Business overview, objectives and business questions |
+| [Database Schema & ER Diagram](02_Data_Modeling/Olist_Database_Schema.docx) | Database structure, entity relationships and data modelling |
+| [Business Questions](03_SQL_Analysis/Olist_Business_Questions.docx) | Business questions addressed through SQL analysis |
